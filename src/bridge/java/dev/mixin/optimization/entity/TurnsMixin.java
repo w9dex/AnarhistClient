@@ -1,0 +1,19 @@
+package dev.mixin.optimization.entity;
+
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.mojang.math.Axis;
+import dev.optimization.Turns;
+import net.minecraft.client.renderer.entity.LivingEntityRenderer;
+import org.joml.Quaternionf;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+
+@Mixin(LivingEntityRenderer.class)
+public abstract class TurnsMixin {
+    @WrapOperation(method = "setupRotations", require = 0, at = @At(value = "INVOKE", target = "Lcom/mojang/math/Axis;rotationDegrees(F)Lorg/joml/Quaternionf;"))
+    private Quaternionf ruhtles$sharedTurn(Axis axis, float degrees, Operation<Quaternionf> original) {
+        Quaternionf turn = Turns.degrees(axis, degrees);
+        return turn != null ? turn : original.call(axis, degrees);
+    }
+}

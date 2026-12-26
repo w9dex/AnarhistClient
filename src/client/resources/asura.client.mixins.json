@@ -1,0 +1,25 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "asura.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AimClientPacketListenerMixin",
+		"AimEntityMixin",
+		"AimGameRendererMixin",
+		"AimMinecraftMixin",
+		"ChatScreenMixin",
+		"FogRendererMixin",
+		"GuiRendererMixin",
+		"KeyboardHandlerMixin",
+		"KeyboardInputMixin",
+		"LocalPlayerMixin",
+		"MouseHandlerMixin",
+		"PlayerMixin",
+		"TotemMixin",
+		"RenderTypeInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

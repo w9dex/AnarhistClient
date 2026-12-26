@@ -1,0 +1,41 @@
+{
+  "targets": {
+    "copy": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_ripple_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        }
+      ],
+      "output": "copy"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_glass_vapor",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "copy",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:glass_vapor_params",
+          "width": 16,
+          "height": 97
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

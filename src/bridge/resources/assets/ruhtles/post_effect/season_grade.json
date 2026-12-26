@@ -1,0 +1,33 @@
+{
+  "targets": { "graded": {}, "out": {} },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/season_grade",
+      "inputs": [
+        { "sampler_name": "In", "target": "minecraft:main" },
+        { "sampler_name": "Depth", "target": "minecraft:main", "use_depth_buffer": true },
+        { "sampler_name": "World", "location": "ruhtles:world_params", "width": 64, "height": 72 },
+        { "sampler_name": "Materials", "location": "ruhtles:season_materials", "width": 128, "height": 128 }
+      ],
+      "output": "graded"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/season_water",
+      "inputs": [
+        { "sampler_name": "In", "target": "graded" },
+        { "sampler_name": "Depth", "target": "minecraft:main", "use_depth_buffer": true },
+        { "sampler_name": "World", "location": "ruhtles:world_params", "width": 64, "height": 72 },
+        { "sampler_name": "Water", "location": "ruhtles:season_water_depth", "width": 1, "height": 1 }
+      ],
+      "output": "out"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_copy",
+      "inputs": [{ "sampler_name": "In", "target": "out" }],
+      "output": "minecraft:main"
+    }
+  ]
+}

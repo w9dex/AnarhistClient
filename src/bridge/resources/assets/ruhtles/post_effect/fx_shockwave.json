@@ -1,0 +1,40 @@
+{
+  "targets": {
+    "out": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/fx_shockwave",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "World",
+          "location": "ruhtles:world_params",
+          "width": 64,
+          "height": 72
+        }
+      ],
+      "output": "out"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "out"
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

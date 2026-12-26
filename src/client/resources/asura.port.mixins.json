@@ -1,0 +1,30 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "asura.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CrosshairMixin",
+		"NoParticlesMixin",
+		"NoWeatherMixin",
+		"NoCloudsMixin",
+		"ViewModelMixin",
+		"FreeLookTurnMixin",
+		"FreeLookCameraMixin",
+		"FullBrightMixin",
+		"EntityCullMixin",
+		"BlockEntityCullMixin",
+		"CalculatorMixin",
+		"CameraHolderMixin",
+		"PickupMixin",
+		"LockScreenMixin",
+		"LockClickMixin",
+		"LockDropMixin",
+		"LockSwapMixin",
+		"SpawnerIconMixin",
+		"BossBarAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

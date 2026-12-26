@@ -1,0 +1,36 @@
+{
+  "targets": {
+    "copy": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_ripple_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        }
+      ],
+      "output": "copy"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_ripple",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "copy",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:ripple_params",
+          "width": 12,
+          "height": 1
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

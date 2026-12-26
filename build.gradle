@@ -1,0 +1,112 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+	id 'org.jetbrains.kotlin.jvm' version '2.4.10'
+}
+
+repositories {
+	mavenCentral()
+	flatDir { dirs "libs" }
+}
+
+loom {
+	accessWidenerPath = file("src/main/resources/asura.accesswidener")
+
+	splitEnvironmentSourceSets()
+
+	mods {
+		"asura" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+sourceSets {
+	client {
+		java.srcDir 'src/bridge/java'
+		resources.srcDir 'src/bridge/resources'
+	}
+}
+
+kotlin {
+	compilerOptions {
+		jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_25
+	}
+	sourceSets {
+		client { kotlin.srcDir 'src/bridge/kotlin' }
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	implementation files("libs/nether-pathfinder-1.6.jar")
+	compileOnly "com.google.code.findbugs:jsr305:3.0.2"
+	implementation(include("dev.redstones.mediaplayerinfo:media-player-info:0.1.0")) { exclude group: "com.github.hypfvieh" }
+	implementation(include("fr.delthas:javamp3:1.0.1"))
+	implementation(include("com.microsoft.onnxruntime:onnxruntime:1.20.0"))
+	implementation(include("org.lwjgl:lwjgl-opencl:3.4.3"))
+	implementation(include("me.friwi:jcefmaven:152.0.6")) { exclude group: "me.friwi", module: "jogl-all"; exclude group: "me.friwi", module: "gluegen-rt" }
+	implementation(include("me.friwi:jcef-api:jcef-17e805a+cef-152.0.6+g708dc14+chromium-152.0.7977.83"))
+	implementation "org.jetbrains.kotlin:kotlin-scripting-jvm-host:2.4.10"
+	implementation "org.jetbrains.kotlin:kotlin-scripting-jvm:2.4.10"
+	implementation "org.jetbrains.kotlin:kotlin-scripting-common:2.4.10"
+	implementation "org.jetbrains.kotlin:kotlin-reflect:2.4.10"
+	implementation "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3"
+	include "org.jetbrains.kotlin:kotlin-stdlib:2.4.10"
+	include "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3"
+	configurations.detachedConfiguration(
+		dependencies.create("org.jetbrains.kotlin:kotlin-scripting-jvm-host:2.4.10"),
+		dependencies.create("org.jetbrains.kotlin:kotlin-reflect:2.4.10")
+	).resolvedConfiguration.resolvedArtifacts.each { artifact ->
+		def id = artifact.moduleVersion.id
+		if (id.group == "org.jetbrains.kotlin" && id.name == "kotlin-stdlib") return
+		include "${id.group}:${id.name}:${id.version}"
+	}
+}
+
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.compilerArgs << "-Xmaxerrs" << "1000"
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	exclude "com/github/lunatrius/**", "fi/dy/masa/**"
+	from(zipTree(file("libs/nether-pathfinder-1.6.jar"))) {
+		exclude "fabric.mod.json", "META-INF/MANIFEST.MF"
+	}
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+	repositories {
+	}
+}

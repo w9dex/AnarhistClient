@@ -1,0 +1,234 @@
+{
+  "targets": {
+    "bright": {},
+    "a": {},
+    "b": {},
+    "near": {},
+    "far": {},
+    "scene": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/flower_prefilter",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "bright"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "bright",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "a",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "a",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "b",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "b",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "near",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "near",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "a",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 3.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "a",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "b",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 5.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_kawase",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "b",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "far",
+      "uniforms": {
+        "BloomConfig": [
+          {
+            "name": "Offset",
+            "type": "float",
+            "value": 7.5
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        }
+      ],
+      "output": "scene"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/flower_composite",
+      "inputs": [
+        {
+          "sampler_name": "Scene",
+          "target": "scene"
+        },
+        {
+          "sampler_name": "Near",
+          "target": "near",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Far",
+          "target": "far",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:flower_params",
+          "width": 4,
+          "height": 1
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

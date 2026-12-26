@@ -1,0 +1,1303 @@
+[
+ {
+  "id": "ruhtles_cape_2",
+  "name": "Ruhtles Cape 2",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_cape",
+  "name": "Ruhtles Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_dark_cape",
+  "name": "Ruhtles Dark Cape",
+  "type": "cape"
+ },
+ {
+  "id": "glitch_cape",
+  "name": "Glitch Cape",
+  "type": "cape",
+  "frames": 14
+ },
+ {
+  "id": "sweatgod_cape",
+  "name": "Sweatgod Cape",
+  "type": "cape",
+  "frames": 5
+ },
+ {
+  "id": "sunset_cape",
+  "name": "Sunset Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ocean_cape",
+  "name": "Ocean Depths Cape",
+  "type": "cape"
+ },
+ {
+  "id": "cotton_candy_cape",
+  "name": "Cotton Candy Cape",
+  "type": "cape"
+ },
+ {
+  "id": "toxic_cape",
+  "name": "Toxic Cape",
+  "type": "cape"
+ },
+ {
+  "id": "midnight_cape",
+  "name": "Midnight Cape",
+  "type": "cape"
+ },
+ {
+  "id": "mint_cape",
+  "name": "Mint Cape",
+  "type": "cape"
+ },
+ {
+  "id": "royal_cape",
+  "name": "Royal Cape",
+  "type": "cape"
+ },
+ {
+  "id": "checker_cape",
+  "name": "Checker Cape",
+  "type": "cape"
+ },
+ {
+  "id": "candy_cane_cape",
+  "name": "Candy Cane Cape",
+  "type": "cape"
+ },
+ {
+  "id": "rainbow_stripes_cape",
+  "name": "Rainbow Stripes Cape",
+  "type": "cape"
+ },
+ {
+  "id": "polka_cape",
+  "name": "Polka Cape",
+  "type": "cape"
+ },
+ {
+  "id": "chevron_cape",
+  "name": "Chevron Cape",
+  "type": "cape"
+ },
+ {
+  "id": "tartan_cape",
+  "name": "Tartan Cape",
+  "type": "cape"
+ },
+ {
+  "id": "forest_camo_cape",
+  "name": "Forest Camo Cape",
+  "type": "cape"
+ },
+ {
+  "id": "arctic_camo_cape",
+  "name": "Arctic Camo Cape",
+  "type": "cape"
+ },
+ {
+  "id": "neon_camo_cape",
+  "name": "Neon Camo Cape",
+  "type": "cape"
+ },
+ {
+  "id": "honeycomb_cape",
+  "name": "Honeycomb Cape",
+  "type": "cape"
+ },
+ {
+  "id": "circuit_cape",
+  "name": "Circuit Cape",
+  "type": "cape"
+ },
+ {
+  "id": "seigaiha_cape",
+  "name": "Seigaiha Cape",
+  "type": "cape"
+ },
+ {
+  "id": "starry_night_cape",
+  "name": "Starry Night Cape",
+  "type": "cape"
+ },
+ {
+  "id": "galaxy_cape",
+  "name": "Galaxy Cape",
+  "type": "cape"
+ },
+ {
+  "id": "nebula_cape",
+  "name": "Nebula Cape",
+  "type": "cape"
+ },
+ {
+  "id": "marble_cape",
+  "name": "Marble Cape",
+  "type": "cape"
+ },
+ {
+  "id": "obsidian_cape",
+  "name": "Obsidian Marble Cape",
+  "type": "cape"
+ },
+ {
+  "id": "carbon_cape",
+  "name": "Carbon Fiber Cape",
+  "type": "cape"
+ },
+ {
+  "id": "leopard_cape",
+  "name": "Leopard Cape",
+  "type": "cape"
+ },
+ {
+  "id": "zebra_cape",
+  "name": "Zebra Cape",
+  "type": "cape"
+ },
+ {
+  "id": "snowflake_cape",
+  "name": "Snowflake Cape",
+  "type": "cape"
+ },
+ {
+  "id": "hearts_cape",
+  "name": "Hearts Cape",
+  "type": "cape"
+ },
+ {
+  "id": "star_cape",
+  "name": "Star Cape",
+  "type": "cape"
+ },
+ {
+  "id": "thunder_cape",
+  "name": "Thunder Cape",
+  "type": "cape"
+ },
+ {
+  "id": "moon_cape",
+  "name": "Moon Cape",
+  "type": "cape"
+ },
+ {
+  "id": "sun_cape",
+  "name": "Sun Cape",
+  "type": "cape"
+ },
+ {
+  "id": "skull_cape",
+  "name": "Skull Cape",
+  "type": "cape"
+ },
+ {
+  "id": "yin_yang_cape",
+  "name": "Balance Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_gold_cape",
+  "name": "Ruhtles Gold Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_ice_cape",
+  "name": "Ruhtles Ice Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_neon_cape",
+  "name": "Ruhtles Neon Cape",
+  "type": "cape"
+ },
+ {
+  "id": "ruhtles_blood_cape",
+  "name": "Ruhtles Blood Cape",
+  "type": "cape"
+ },
+ {
+  "id": "rainbow_flow_cape",
+  "name": "Rainbow Flow Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "fire_cape",
+  "name": "Fire Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "soul_fire_cape",
+  "name": "Soul Fire Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "matrix_cape",
+  "name": "Matrix Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "aurora_cape",
+  "name": "Aurora Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "twinkle_cape",
+  "name": "Twinkle Cape",
+  "type": "cape",
+  "frames": 24
+ },
+ {
+  "id": "plasma_cape",
+  "name": "Plasma Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "ruhtles_pulse_cape",
+  "name": "Ruhtles Pulse Cape",
+  "type": "cape",
+  "frames": 24
+ },
+ {
+  "id": "ocean_waves_cape",
+  "name": "Tide Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "storm_cape",
+  "name": "Storm Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "lava_lamp_cape",
+  "name": "Lava Lamp Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "heartbeat_cape",
+  "name": "Heartbeat Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "synthwave_cape",
+  "name": "Synthwave Cape",
+  "type": "cape",
+  "frames": 24
+ },
+ {
+  "id": "snowfall_cape",
+  "name": "Snowfall Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "glitch_galaxy_cape",
+  "name": "Glitch Galaxy Cape",
+  "type": "cape",
+  "frames": 16
+ },
+ {
+  "id": "portal_cape",
+  "name": "Portal Cape",
+  "type": "cape",
+  "frames": 32
+ },
+ {
+  "id": "barber_cape",
+  "name": "Barber Cape",
+  "type": "cape",
+  "frames": 24
+ },
+ {
+  "id": "ruhtles_wings",
+  "name": "Ruhtles Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_dark_wings",
+  "name": "Ruhtles Dark Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_ghoul_wings",
+  "name": "Ruhtles Ghoul Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_rocker_wings",
+  "name": "Ruhtles Rocker Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "wings",
+  "name": "Wings",
+  "type": "wings",
+  "frames": 10,
+  "icon": true
+ },
+ {
+  "id": "wings_ii",
+  "name": "Wings II",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "trident_wings",
+  "name": "Trident Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "easter_wings",
+  "name": "Easter Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "angel_wings",
+  "name": "Angel Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "baby_dragon_wings",
+  "name": "Baby Dragon Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "dragon_wings_blue",
+  "name": "Dragon Wings Blue",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "spider_wings",
+  "name": "Spider Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "vulcano_wings",
+  "name": "Vulcano Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "angelic_wings",
+  "name": "Angelic Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "phoenix_wings",
+  "name": "Phoenix Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "raven_wings",
+  "name": "Raven Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "frost_wings",
+  "name": "Frost Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "golden_wings",
+  "name": "Golden Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "sakura_wings",
+  "name": "Sakura Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "emerald_wings",
+  "name": "Emerald Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "demon_wings",
+  "name": "Demon Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "dragon_wings_green",
+  "name": "Green Dragon Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "void_wings",
+  "name": "Void Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "bone_wings",
+  "name": "Bone Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "monarch_wings",
+  "name": "Monarch Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "morpho_wings",
+  "name": "Morpho Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "fairy_wings",
+  "name": "Fairy Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "luna_wings",
+  "name": "Luna Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "mech_wings",
+  "name": "Mech Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "jet_wings",
+  "name": "Jet Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "crystal_wings",
+  "name": "Crystal Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "amethyst_wings",
+  "name": "Amethyst Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "ruby_wings",
+  "name": "Ruby Wings",
+  "type": "wings",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_katana_back",
+  "name": "Ruhtles Katana Back",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_frog_backpack",
+  "name": "Ruhtles Frog Backpack",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_5",
+  "name": "Backpack 5",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_6",
+  "name": "Backpack 6",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_7",
+  "name": "Backpack 7",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_8",
+  "name": "Backpack 8",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_4",
+  "name": "Backpack 4",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_9",
+  "name": "Backpack 9",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_3",
+  "name": "Backpack 3",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_2",
+  "name": "Backpack 2",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "backpack_1",
+  "name": "Backpack 1",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "jetpack",
+  "name": "Jetpack",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "scarf",
+  "name": "Red Scarf",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "blue_scarf",
+  "name": "Winter Scarf",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "rainbow_scarf",
+  "name": "Rainbow Scarf",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "quiver",
+  "name": "Quiver",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "crystal_blade",
+  "name": "Crystal Blade",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "flame_blade",
+  "name": "Flame Blade",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "void_blade",
+  "name": "Void Blade",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "great_axe",
+  "name": "Great Axe",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "round_shield",
+  "name": "Round Shield",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "knight_shield",
+  "name": "Knight Shield",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "guitar",
+  "name": "Guitar",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "fox_tail",
+  "name": "Fox Tail",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "cat_tail",
+  "name": "Cat Tail",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "dragon_tail",
+  "name": "Dragon Tail",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "wolf_tail",
+  "name": "Wolf Tail",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "bow_tie",
+  "name": "Bow Tie",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "black_bow_tie",
+  "name": "Black Bow Tie",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "ruby_necklace",
+  "name": "Ruby Necklace",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "emerald_necklace",
+  "name": "Emerald Necklace",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "orbit_gems",
+  "name": "Orbiting Gems",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "fire_orbit",
+  "name": "Fire Orbit",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "adventure_pack",
+  "name": "Adventure Pack",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "school_bag",
+  "name": "School Bag",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "turtle_shell",
+  "name": "Turtle Shell",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "energy_belt",
+  "name": "Energy Belt",
+  "type": "bodywear",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_pet_4",
+  "name": "Ruhtles Pet 4",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_pet_3",
+  "name": "Ruhtles Pet 3",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_pet_2",
+  "name": "Ruhtles Pet 2",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_pet_1",
+  "name": "Ruhtles Pet 1",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_cake_pet",
+  "name": "Ruhtles Cake Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_bee",
+  "name": "Ruhtles Bee",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "pet_2",
+  "name": "Pet 2",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "pet",
+  "name": "Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "diamond_pet",
+  "name": "Diamond Pet",
+  "type": "pet",
+  "frames": 9,
+  "icon": true
+ },
+ {
+  "id": "radish_pet",
+  "name": "Radish Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "demon_pet",
+  "name": "Demon Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "angel_pet",
+  "name": "Angel Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "slime_pet",
+  "name": "Slime Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "magma_slime",
+  "name": "Magma Slime",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ghost_pet",
+  "name": "Ghost Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "mini_dragon",
+  "name": "Mini Dragon",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "frost_dragon",
+  "name": "Frost Dragon",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "shadow_dragon",
+  "name": "Shadow Dragon",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "owl_pet",
+  "name": "Owl Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "penguin_pet",
+  "name": "Penguin Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "cat_pet",
+  "name": "Cat Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "black_cat",
+  "name": "Black Cat",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "axolotl_pet",
+  "name": "Axolotl Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "floating_eye",
+  "name": "Floating Eye",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ender_eye_pet",
+  "name": "Watcher Eye",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "drone_pet",
+  "name": "Drone Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "jellyfish_pet",
+  "name": "Jellyfish Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ufo_pet",
+  "name": "UFO Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "arcane_orb",
+  "name": "Arcane Orb",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "solar_orb",
+  "name": "Solar Orb",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "frost_orb",
+  "name": "Frost Orb",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "lantern_pet",
+  "name": "Pumpkin Lantern",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "cloud_pet",
+  "name": "Cloud Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "storm_cloud",
+  "name": "Storm Cloud",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "bat_pet",
+  "name": "Bat Pet",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "fish_bowl",
+  "name": "Fish Bowl",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "clawd_pet",
+  "name": "Clawd",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "verity_pet",
+  "name": "Verity",
+  "type": "pet",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_dark_hat",
+  "name": "Ruhtles Dark Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_nimb",
+  "name": "Ruhtles Nimb",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_leaf_hat",
+  "name": "Ruhtles Leaf Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_frog_hat",
+  "name": "Ruhtles Frog Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "hat_mask",
+  "name": "Hat Mask",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "penguin_hat",
+  "name": "Penguin Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "hat",
+  "name": "Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ruhtles_bear_hat",
+  "name": "Ruhtles Bear Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "armadillo_hat",
+  "name": "Armadillo Hat",
+  "type": "hat",
+  "frames": 30,
+  "icon": true
+ },
+ {
+  "id": "camel_hat",
+  "name": "Camel Hat",
+  "type": "hat",
+  "frames": 15,
+  "icon": true
+ },
+ {
+  "id": "chicken_hat",
+  "name": "Chicken Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "frog_hat",
+  "name": "Frog Hat",
+  "type": "hat",
+  "frames": 13,
+  "icon": true
+ },
+ {
+  "id": "sheep_hat",
+  "name": "Sheep Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "top_hat",
+  "name": "Top Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "royal_crown",
+  "name": "Royal Crown",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ice_crown",
+  "name": "Ice Crown",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "wizard_hat",
+  "name": "Wizard Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "witch_hat",
+  "name": "Witch Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "viking_helmet",
+  "name": "Viking Helmet",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "party_hat",
+  "name": "Party Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "cowboy_hat",
+  "name": "Cowboy Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "golden_halo",
+  "name": "Golden Halo",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "neon_halo",
+  "name": "Neon Halo",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "void_halo",
+  "name": "Void Halo",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "devil_horns",
+  "name": "Devil Horns",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "dragon_horns",
+  "name": "Dragon Horns",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "cat_ears",
+  "name": "Cat Ears",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "fox_ears",
+  "name": "Fox Ears",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "bunny_ears",
+  "name": "Bunny Ears",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "chef_hat",
+  "name": "Chef Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "red_beanie",
+  "name": "Red Beanie",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "mint_beanie",
+  "name": "Mint Beanie",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "santa_hat",
+  "name": "Santa Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "pirate_hat",
+  "name": "Pirate Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "headphones",
+  "name": "Headphones",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "gamer_headphones",
+  "name": "Gamer Headphones",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "propeller_cap",
+  "name": "Propeller Cap",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "mushroom_cap",
+  "name": "Mushroom Cap",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "glow_shroom",
+  "name": "Glow Shroom",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "antlers",
+  "name": "Antlers",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "graduation_cap",
+  "name": "Graduation Cap",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "flower_crown",
+  "name": "Flower Crown",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "pumpkin_head",
+  "name": "Pumpkin Head",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "astronaut_helmet",
+  "name": "Astronaut Helmet",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "ninja_headband",
+  "name": "Ninja Headband",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "shadow_headband",
+  "name": "Shadow Headband",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "duck_hat",
+  "name": "Duck Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "unicorn_horn",
+  "name": "Unicorn Horn",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "cyber_visor",
+  "name": "Cyber Visor",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "red_visor",
+  "name": "Red Visor",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "bucket_hat",
+  "name": "Bucket Hat",
+  "type": "hat",
+  "icon": true
+ },
+ {
+  "id": "dirt_bike",
+  "name": "\u041c\u043e\u0442\u0438\u043a \u043a\u043e\u0434\u044b\u043a\u0430",
+  "type": "mount",
+  "icon": true
+ },
+ {
+  "id": "dirt_bike_cyan",
+  "name": "\u041c\u043e\u0442\u0438\u043a \u043a\u043e\u0434\u044b\u043a\u0430 (\u0433\u043e\u043b\u0443\u0431\u043e\u0439)",
+  "type": "mount",
+  "icon": true
+ },
+ {
+  "id": "dirt_bike_red",
+  "name": "\u041c\u043e\u0442\u0438\u043a \u043a\u043e\u0434\u044b\u043a\u0430 (\u043a\u0440\u0430\u0441\u043d\u044b\u0439)",
+  "type": "mount",
+  "icon": true
+ }
+]

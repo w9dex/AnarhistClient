@@ -1,0 +1,41 @@
+﻿[14:35:21] [Worker-Main-4/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_kawase_down): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:post/gui_kawase_down:5: error: 'location qualifier on input' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-5/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_down): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:post/gui_down:5: error: 'location qualifier on input' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-4/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_wheel): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:core/sdf_rect:15: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_rect:16: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_rect:17: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_rect:18: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-5/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_shadow): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:core/sdf_shadow:15: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_shadow:16: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_shadow:17: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_shadow:18: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-4/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/msdf_text): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:core/msdf_text:10: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/msdf_text:11: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-4/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_glass): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:core/sdf_glass:16: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_glass:17: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_glass:18: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_glass:19: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_glass:20: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+asura:core/sdf_glass:21: error: 'location qualifier on output' : not supported for this version or the enabled extensions
+[14:35:21] [Worker-Main-8/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_rect): 
+[14:35:21] [Worker-Main-3/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_head): 
+[14:35:21] [Worker-Main-2/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_gradient): 
+[14:35:21] [Worker-Main-1/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_outline): 
+[14:35:21] [Worker-Main-4/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_kawase_up): 
+com.mojang.renderpearl.util.ShaderCompileException: Couldn't parse GLSL: asura:post/gui_kawase_up:5: error: 'location qualifier on input' : not supported for this version or the enabled extensions
+[14:35:22] [Worker-Main-3/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_kawase_down): 
+[14:35:22] [Worker-Main-3/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_down): 
+[14:35:22] [Worker-Main-7/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_wheel): 
+[14:35:22] [Worker-Main-5/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_shadow): 
+[14:35:22] [Worker-Main-8/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/msdf_text): 
+[14:35:22] [Worker-Main-3/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_glass): 
+[14:35:22] [Worker-Main-2/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_rect): 
+[14:35:22] [Worker-Main-2/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_head): 
+[14:35:22] [Worker-Main-11/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_gradient): 
+[14:35:22] [Worker-Main-9/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/sdf_outline): 
+[14:35:22] [Worker-Main-2/ERROR] (Minecraft) Couldn't compile pipeline (asura:pipeline/gui_kawase_up): 

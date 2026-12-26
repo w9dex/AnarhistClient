@@ -1,0 +1,81 @@
+{
+  "targets": {
+    "orig": {},
+    "a": {},
+    "b": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "orig"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_kuwahara",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "orig",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "a"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_ukiyoe",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "a",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Orig",
+          "target": "orig"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

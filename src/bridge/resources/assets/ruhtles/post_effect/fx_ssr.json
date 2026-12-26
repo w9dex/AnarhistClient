@@ -1,0 +1,86 @@
+{
+  "targets": {
+    "water_mask": {},
+    "out": {},
+    "reflection": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/fx_ssr_water_mask",
+      "inputs": [
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "World",
+          "location": "ruhtles:world_params",
+          "width": 64,
+          "height": 72
+        }
+      ],
+      "output": "water_mask"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/fx_ssr_ground",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "World",
+          "location": "ruhtles:world_params",
+          "width": 64,
+          "height": 72
+        },
+        {
+          "sampler_name": "Water",
+          "target": "water_mask"
+        }
+      ],
+      "output": "out"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/fx_ssr",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "out"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "World",
+          "location": "ruhtles:world_params",
+          "width": 64,
+          "height": 72
+        }
+      ],
+      "output": "reflection"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/bloom_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "reflection"
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}

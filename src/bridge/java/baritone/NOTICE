@@ -1,0 +1,4 @@
+This mod contains Baritone (https://github.com/cabaletta/baritone, tag v1.20.0, commit 25111daedf1d59e6a8dfb5a3e61885cdb8d953df),
+built from its unmodified source under the baritone.* packages. Baritone is licensed under the GNU Lesser General Public
+License v3.0 (see LICENSE in this folder); that part of the mod stays under LGPL-3.0.
+It also bundles nether-pathfinder 1.6 by babbaj (https://github.com/babbaj/nether-pathfinder) as a plain library.

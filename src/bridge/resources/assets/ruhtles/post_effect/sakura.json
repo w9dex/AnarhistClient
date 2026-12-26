@@ -1,0 +1,149 @@
+{
+  "targets": {
+    "orig": {},
+    "a": {},
+    "b": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_copy",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main"
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "orig"
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_blur",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "orig",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "a",
+      "uniforms": {
+        "BlurConfig": [
+          {
+            "name": "Direction",
+            "type": "vec2",
+            "value": [
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "name": "Threshold",
+            "type": "float",
+            "value": 0.62
+          },
+          {
+            "name": "Spread",
+            "type": "float",
+            "value": 2.2
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_blur",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "a",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "b",
+      "uniforms": {
+        "BlurConfig": [
+          {
+            "name": "Direction",
+            "type": "vec2",
+            "value": [
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "name": "Threshold",
+            "type": "float",
+            "value": -1.0
+          },
+          {
+            "name": "Spread",
+            "type": "float",
+            "value": 2.2
+          }
+        ]
+      }
+    },
+    {
+      "vertex_shader": "minecraft:core/screenquad",
+      "fragment_shader": "ruhtles:post/ruhtles_sakura",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "orig",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Bloom",
+          "target": "b",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Depth",
+          "target": "minecraft:main",
+          "use_depth_buffer": true
+        },
+        {
+          "sampler_name": "Params",
+          "location": "ruhtles:params",
+          "width": 16,
+          "height": 1
+        }
+      ],
+      "output": "minecraft:main"
+    }
+  ]
+}
